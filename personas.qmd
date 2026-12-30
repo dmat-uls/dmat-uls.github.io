@@ -45,7 +45,7 @@ Secretaria<br>
 *Docteur en Mathématiques, Université de Bourgogne*<br>
 Profesor Asistente<br>
 <i class="bi bi-envelope"></i> [diego.arcis@userena.cl](mailto:diego.arcis@userena.cl)<br>
-<i class="bi bi-globe"></i> [arcisd.github.io](https://arcisd.github.io/){target="_blank"}<br>
+<i class="bi bi-globe"></i> [página personal](https://arcisd.github.io/){target="_blank"}<br>
 <i class="bi bi-building"></i> Oficina 202
 :::
 
@@ -70,7 +70,7 @@ Profesor Titular<br>
 *Doctor en Matemáticas, Universidad de Talca*<br>
 Sin jerarquía<br>
 <i class="bi bi-envelope"></i> [roberto.diazv1@userena.cl](mailto:roberto.diazv1@userena.cl)<br>
-<i class="bi bi-globe"></i> [sites.google.com/robertodiaz](https://sites.google.com/view/robertodiaz/){target="_blank"}<br>
+<i class="bi bi-globe"></i> [página personal](https://sites.google.com/view/robertodiaz/){target="_blank"}<br>
 <i class="bi bi-building"></i> Oficina XXX
 :::
 
@@ -199,7 +199,7 @@ Profesor Titular<br>
 *Doctor en Ciencias Aplicadas con mención en Ingeniería Matemáticas, Universidad de Concepción*<br>
 Profesor Asistente<br>
 <i class="bi bi-envelope"></i> [rodrigo.vejar@userena.cl](mailto:rodrigo.vejar@userena.cl)<br>
-<i class="bi bi-globe"></i> [rodrigovejar.github.io](https://rodrigovejar.github.io/){target="_blank"}<br>
+<i class="bi bi-globe"></i> [página personal](https://rodrigovejar.github.io/){target="_blank"}<br>
 <i class="bi bi-building"></i> Oficina XXX
 :::
 
