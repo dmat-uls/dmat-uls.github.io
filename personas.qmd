@@ -1,0 +1,206 @@
+---
+page-layout: full
+---
+
+## Dirección
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Eduardo Notte
+Director<br>
+<i class="bi bi-envelope"></i> [enotte@userena.cl](mailto:enotte@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Milton Espinoza
+Secretario académico<br>
+<i class="bi bi-envelope"></i> [milton.espinozae@userena.cl](mailto:milton.espinozae@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina 211
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Areli Arancibia
+Profesional de apoyo<br>
+<i class="bi bi-envelope"></i> [areli.arancibia@userena.cl](mailto:areli.arancibia@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Lizeth Moreno
+Secretaria<br>
+<i class="bi bi-envelope"></i> [lizeth.moreno@userena.cl](mailto:lizeth.moreno@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+:::
+
+## Académicos
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Diego Arcis
+*Docteur en Mathématiques, Université de Bourgogne*<br>
+Profesor Asistente<br>
+<i class="bi bi-envelope"></i> [diego.arcis@userena.cl](mailto:diego.arcis@userena.cl)<br>
+<i class="bi bi-globe"></i> [arcisd.github.io](https://arcisd.github.io/){target="_blank"}<br>
+<i class="bi bi-building"></i> Oficina 202
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Eliana Bustamante
+*Magíster en Matemáticas, Universidad de La Serena*<br>
+Profesora Asistente<br>
+<i class="bi bi-envelope"></i> [ebustamante@userena.cl](mailto:ebustamante@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Marco Corgini
+*Doctor en...*<br>
+Profesor Titular<br>
+<i class="bi bi-envelope"></i> [mcorgini@userena.cl](mailto:mcorgini@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Roberto Díaz
+*Doctor en Matemáticas, Universidad de Talca*<br>
+Sin jerarquía<br>
+<i class="bi bi-envelope"></i> [roberto.diazv1@userena.cl](mailto:roberto.diazv1@userena.cl)<br>
+<i class="bi bi-globe"></i> [sites.google.com/robertodiaz](https://sites.google.com/view/robertodiaz/){target="_blank"}<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Milton Espinoza
+*Doctor en Matemáticas, Universidad de Chile*<br>
+Profesor Asociado<br>
+<i class="bi bi-envelope"></i> [milton.espinozae@userena.cl](mailto:milton.espinozae@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina 211
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Cristián González
+*Doctor in Mathematics, The Ohio State University*<br>
+Profesor Titular<br>
+<i class="bi bi-envelope"></i> [cgonzalez@userena.cl](mailto:cgonzalez@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Irene Inoquio
+*Doctora en Ciencias con mención en Matemáticas, Universidad Católica del Norte*<br>
+Profesora Asociada<br>
+<i class="bi bi-envelope"></i> [irene.inoquio@userena.cl](mailto:irene.inoquio@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Cristián Insunza
+*Doctor en...*<br>
+Sin jerarquía<br>
+<i class="bi bi-envelope"></i> [hola@userena.cl](mailto:hola@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Eric Jeltsch
+*Doctor en Ingeniería, Universität Bremen*<br>
+Profesor Asociado<br>
+<i class="bi bi-envelope"></i> [hola@userena.cl](mailto:hola@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Gustavo Labbé
+*Doctor en Matemáticas, Pontificia Universidad Católica de Chile*<br>
+Profesor Asociado<br>
+<i class="bi bi-envelope"></i> [glabbe@userena.cl](mailto:glabbe@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Guillermo Leyton
+*Licenciado en...*<br>
+Profesor Asistente<br>
+<i class="bi bi-envelope"></i> [gleyton@userena.cl](mailto:gleyton@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Héctor Moreno
+*Doctor en Matemáticas, Pontificia Universidad Católica de Chile*<br>
+Profesor Asociado<br>
+<i class="bi bi-envelope"></i> [hmoreno@userena.cl](mailto:hmoreno@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Carlos Navarrete
+*Doctor en...*<br>
+Profesor Asociado<br>
+<i class="bi bi-envelope"></i> [hola@userena.cl](mailto:hola@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Eduardo Notte
+*Doctor en Matemática Aplicada, Universidade Estadual de Campinas*<br>
+Profesor Asociado<br>
+<i class="bi bi-envelope"></i> [enotte@userena.cl](mailto:enotte@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Aldo Pereira
+*Doctor en Matemáticas, Universidad de Talca*<br>
+Profesor Asociado<br>
+<i class="bi bi-envelope"></i> [aldo.pereira@userena.cl](mailto:aldo.pereira@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Palmenia Rodríguez
+*Doctora en...*<br>
+Profesora Asociada<br>
+<i class="bi bi-envelope"></i> [prodriguez@userena.cl](mailto:prodriguez@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Justino Sánchez
+*Doctor en Ciencias con mención en Matemáticas, Universidad de Santiago de Chile*<br>
+Profesor Titular<br>
+<i class="bi bi-envelope"></i> [jsanchez@userena.cl](mailto:jsanchez@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Rossana Tabilo
+*Magíster en Matemáticas, Universidad de La Serena*<br>
+Profesora Asistente<br>
+<i class="bi bi-envelope"></i> [rtabilo@userena.cl](mailto:rtabilo@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Héctor Torres
+*Doctor en Ciencias Aplicadas con mención en Ingeniería Matemáticas, Universidad de Concepción*<br>
+Profesor Titular<br>
+<i class="bi bi-envelope"></i> [htorres@userena.cl](mailto:htorres@userena.cl)<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Rodrigo Véjar
+*Doctor en Ciencias Aplicadas con mención en Ingeniería Matemáticas, Universidad de Concepción*<br>
+Profesor Asistente<br>
+<i class="bi bi-envelope"></i> [rodrigo.vejar@userena.cl](mailto:rodrigo.vejar@userena.cl)<br>
+<i class="bi bi-globe"></i> [rodrigovejar.github.io](https://rodrigovejar.github.io/){target="_blank"}<br>
+<i class="bi bi-building"></i> Oficina XXX
+:::
+
+:::

@@ -1,0 +1,9 @@
+---
+title: "Noticias"
+page-layout: full
+listing:
+  contents: noticias
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+---

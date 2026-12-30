@@ -1,0 +1,48 @@
+project:
+  type: website
+
+website:
+  title: "Departamento de Matemáticas - Universidad de La Serena"
+  navbar:
+    pinned: true
+    title: false
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: personas.qmd
+        text: Personas
+      - href: pregrado.qmd
+        text: Pregrado
+      - href: posgrado.qmd
+        text: Posgrado
+      - href: investigacion.qmd
+        text: Investigación
+      - href: seminarios.qmd
+        text: Seminarios
+      - href: vinculacion.qmd
+        text: Vinculación  
+    tools:
+      - icon: instagram
+        href: https://www.instagram.com/tu_cuenta_aqui/
+        text: Instagram
+        target: _blank
+  page-footer:
+    center: |
+      <img src="/images/logo-dmat-uls.png" alt="Departamento de Matemáticas - ULS" class="footer-logo logo-light" width="300">
+      <img src="/images/logo-dmat-uls-2.png" alt="Departamento de Matemáticas - ULS" class="footer-logo logo-dark" width="300">
+
+      © 2026 Departamento de Matemáticas · Universidad de La Serena<br>
+      Avenida Juan Cisternas 1200, La Serena, Chile<br>
+      [demat@userena.cl](mailto:demat@userena.cl)
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    include-before-body: banner.html
+    toc: false
+  
+lang: es
+date-format: "D MMM, YYYY"

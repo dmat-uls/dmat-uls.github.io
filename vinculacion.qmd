@@ -1,0 +1,14 @@
+---
+title: "Vinculación"
+page-layout: full
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Roberto Díaz
+Encargado<br>
+<i class="bi bi-envelope"></i> [roberto.diazv1@userena.cl](mailto:roberto.diazv1@userena.cl)
+:::
+
+:::

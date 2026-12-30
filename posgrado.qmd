@@ -1,0 +1,154 @@
+---
+title: Magíster en Matemáticas
+page-layout: full
+---
+
+## Programa
+
+En construcción...
+
+## Comité
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Irene Inoquio
+Directora<br>
+<i class="bi bi-envelope"></i> [irene.inoquio@userena.cl](mailto:irene.inoquio@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Rodrigo Véjar
+Director alterno<br>
+<i class="bi bi-envelope"></i> [rodrigo.vejar@userena.cl](mailto:rodrigo.vejar@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Diego Arcis
+Miembro del comité<br>
+<i class="bi bi-envelope"></i> [diego.arcis@userena.cl](mailto:diego.arcis@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Roberto Díaz
+Miembro del comite<br>
+<i class="bi bi-envelope"></i> [roberto.diazv1@userena.cl](mailto:roberto.diazv1@userena.cl)
+:::
+
+:::
+
+## Claustro
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Diego Arcis
+*Docteur en Mathématiques, Université de Bourgogne*<br>
+Línea de investigación: Álgebra<br>
+<i class="bi bi-envelope"></i> [diego.arcis@userena.cl](mailto:diego.arcis@userena.cl)<br>
+<i class="bi bi-globe"></i> [página personal](https://arcisd.github.io/){target="_blank"}
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Roberto Díaz
+*Doctor en Matemáticas, Universidad de Talca*<br>
+Línea de investigación: Álgebra<br>
+<i class="bi bi-envelope"></i> [roberto.diazv1@userena.cl](mailto:roberto.diazv1@userena.cl)<br>
+<i class="bi bi-globe"></i> [página personal](https://sites.google.com/view/robertodiaz/){target="_blank"}
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Milton Espinoza
+*Doctor en Matemáticas, Universidad de Chile*<br>
+Línea de investigación: Álgebra<br>
+<i class="bi bi-envelope"></i> [milton.espinozae@userena.cl](mailto:milton.espinozae@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Irene Inoquio
+*Doctora en Ciencias con mención en Matemáticas, Universidad Católica del Norte*<br>
+Línea de investigación: Análisis<br>
+<i class="bi bi-envelope"></i> [irene.inoquio@userena.cl](mailto:irene.inoquio@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Cristián Insunza
+*Doctor en...*<br>
+Línea de investigación: Análisis<br>
+<i class="bi bi-envelope"></i> [hola@userena.cl](mailto:hola@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Héctor Moreno
+*Doctor en Matemáticas, Pontificia Universidad Católica de Chile*<br>
+Línea de investigación: Análisis<br>
+<i class="bi bi-envelope"></i> [hmoreno@userena.cl](mailto:hmoreno@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Eduardo Notte
+*Doctor en Matemática Aplicada, Universidade Estadual de Campinas*<br>
+Línea de investigación: Análisis<br>
+<i class="bi bi-envelope"></i> [enotte@userena.cl](mailto:enotte@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Aldo Pereira
+*Doctor en Matemáticas, Universidad de Talca*<br>
+Línea de investigación: Análisis<br>
+<i class="bi bi-envelope"></i> [aldo.pereira@userena.cl](mailto:aldo.pereira@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Justino Sánchez
+*Doctor en Ciencias con mención en Matemáticas, Universidad de Santiago de Chile*<br>
+Línea de investigación: Análisis<br>
+<i class="bi bi-envelope"></i> [jsanchez@userena.cl](mailto:jsanchez@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Héctor Torres
+*Doctor en Ciencias Aplicadas con mención en Ingeniería Matemáticas, Universidad de Concepción*<br>
+Línea de investigación: Análisis<br>
+<i class="bi bi-envelope"></i> [htorres@userena.cl](mailto:htorres@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .card .p-3}
+### Rodrigo Véjar
+*Doctor en Ciencias Aplicadas con mención en Ingeniería Matemáticas, Universidad de Concepción*<br>
+Línea de investigación: Análisis<br>
+<i class="bi bi-envelope"></i> [rodrigo.vejar@userena.cl](mailto:rodrigo.vejar@userena.cl)<br>
+<i class="bi bi-globe"></i> [página personal](https://rodrigovejar.github.io/){target="_blank"}
+:::
+
+:::
+
+## Estudiantes
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### René Rojas
+Ingreso 2026<br>
+<i class="bi bi-envelope"></i> [rrojasm@userena.cl](mailto:rrojasm@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Katherine Ángel
+Ingreso 2026<br>
+<i class="bi bi-envelope"></i> [kangel@userena.cl](mailto:kangel@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Hugo Cerón
+Ingreso 2025<br>
+<i class="bi bi-envelope"></i> [hugo.ceron@userena.cl](mailto:hugo.ceron@userena.cl)
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Coraima Robles
+Ingreso 2025<br>
+<i class="bi bi-envelope"></i> [coraima.robles@userena.cl](mailto:coraima.robles@userena.cl)
+:::
+
+:::

@@ -1,0 +1,7 @@
+---
+title: "Título de la noticia o evento"
+date: "2026-12-27"
+description: "Un resumen breve de una o dos líneas que se verá en el inicio."
+---
+
+Aquí va el texto completo de la noticia, enlaces, afiches o imágenes.

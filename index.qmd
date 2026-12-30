@@ -1,0 +1,19 @@
+---
+page-layout: full
+listing:
+  id: noticias-recientes
+  contents: noticias
+  sort: "date desc"
+  type: default
+  max-items: 3
+  fields: [date, title, description]
+---
+
+Bienvenidos al sitio oficial del **Departamento de Matemáticas** de la Universidad de La Serena.
+
+## Noticias recientes
+
+::: {#noticias-recientes}
+:::
+
+[Ver todas las noticias →](noticias.qmd)

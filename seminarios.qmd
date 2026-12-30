@@ -1,0 +1,16 @@
+---
+title: "Seminarios"
+page-layout: full
+---
+
+## Coloquio
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .card .p-3}
+### Rodrigo Véjar
+Encargado<br>
+<i class="bi bi-envelope"></i> [rodrigo.vejar@userena.cl](mailto:rodrigo.vejar@userena.cl)
+:::
+
+:::
