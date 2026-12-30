@@ -28,8 +28,8 @@ website:
         target: _blank
   page-footer:
     center: |
-      <img src="/images/logo-dmat-uls.png" alt="Departamento de Matemáticas - ULS" class="footer-logo logo-light" width="300">
-      <img src="/images/logo-dmat-uls-2.png" alt="Departamento de Matemáticas - ULS" class="footer-logo logo-dark" width="300">
+      <img src="/images/logo-dmat-uls.webp" alt="Departamento de Matemáticas - ULS" class="footer-logo logo-light" width="300">
+      <img src="/images/logo-dmat-uls-2.webp" alt="Departamento de Matemáticas - ULS" class="footer-logo logo-dark" width="300">
 
       © 2026 Departamento de Matemáticas · Universidad de La Serena<br>
       Avenida Juan Cisternas 1200, La Serena, Chile<br>
