@@ -48,6 +48,29 @@ h1.title {
   z-index: 10;
 }
 
+/* Ajustes del banner para celulares (pantallas pequeñas) */
+@media (max-width: 991px) {
+  .banner-superior {
+    padding: 55px 10px 15px 10px; /* Espacio arriba para que el escudo no tape el título */
+  }
+
+  /* Evita que la imagen principal del edificio/título se corte a los lados */
+  .banner-superior > a > img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  /* Mantiene el escudo de la ULS pequeño en la esquina superior izquierda */
+  .banner-logo-uls {
+    height: 42px !important;
+    width: auto !important;
+    max-width: none !important;
+    top: 10px;
+    left: 10px;
+  }
+}
 
 /* ==========================================================================
    3. BARRA DE NAVEGACIÓN (INSTAGRAM, MENÚ, LUPA Y MODO OSCURO)
