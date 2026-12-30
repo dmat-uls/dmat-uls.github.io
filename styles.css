@@ -1,0 +1,203 @@
+/* ==========================================================================
+   1. CONFIGURACIÓN GENERAL Y TÍTULOS
+   ========================================================================== */
+
+/* Elimina la franja blanca que Quarto agrega por defecto arriba del banner */
+body, body.nav-fixed {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+/* Centra el título principal (h1) en todas las páginas */
+h1.title {
+  text-align: center;
+}
+
+
+/* ==========================================================================
+   2. BANNER SUPERIOR Y LOGO ULS
+   ========================================================================== */
+
+/* Contenedor principal del banner de ancho completo (desaparece al bajar) */
+.banner-superior {
+  width: 100%;
+  background-color: #2c3e50;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  position: relative; /* Necesario para posicionar el logo ULS respecto a este cuadro */
+}
+
+/* Imagen central del edificio/título dentro del banner */
+.banner-superior img {
+  max-height: 450px;
+  width: auto;
+  margin-top: -30px;
+  margin-bottom: -70px;
+}
+
+/* Escudo de la ULS en la esquina superior izquierda del banner */
+.banner-logo-uls {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  height: 75px;
+  width: auto;
+  margin-top: 0 !important; /* Anula el margen negativo heredado de .banner-superior img */
+  z-index: 10;
+}
+
+
+/* ==========================================================================
+   3. BARRA DE NAVEGACIÓN (INSTAGRAM, MENÚ, LUPA Y MODO OSCURO)
+   ========================================================================== */
+
+/* Mantiene fija solo la barra de botones arriba cuando el banner ya subió */
+#quarto-header {
+  position: sticky !important;
+  top: 0;
+  z-index: 1030;
+}
+
+/* Alineación en pantallas grandes (escritorio) */
+@media (min-width: 992px) {
+  .navbar .navbar-container {
+    position: relative;
+  }
+
+  /* Centra los botones principales del menú */
+  .navbar .navbar-collapse {
+    justify-content: center;
+  }
+
+  .navbar-nav {
+    margin: 0 auto;
+  }
+
+  /* Deja las herramientas (Instagram + modo oscuro) sin mover el menú centrado */
+  .quarto-navbar-tools {
+    position: static;
+  }
+
+  /* Manda el ícono de Instagram al extremo izquierdo */
+  .quarto-navbar-tools a[href*="instagram"] {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  /* Manda el botón de modo oscuro al extremo derecho */
+  .quarto-color-scheme-toggle {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  /* Lupa a la izquierda del botón de modo oscuro */
+  #quarto-search {
+    position: absolute;
+    right: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+
+/* Animación de elevación y línea inferior al pasar el mouse por los botones del menú */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  transition: width 0.3s ease, left 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  transform: translateY(-2px);
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 80%;
+  left: 10%;
+}
+
+
+/* ==========================================================================
+   4. TARJETAS DE PERSONAS / ACADÉMICOS (MODO CLARO)
+   ========================================================================== */
+
+/* Diseño base y transición suave de cada tarjeta */
+.card {
+  background-color: #f4f6f9;
+  border: 1px solid #d9e2ec;
+  border-radius: 14px;
+  padding: 1rem !important;
+  font-size: 0.9rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+/* Título (nombre del académico) dentro de la tarjeta */
+.card h3 {
+  font-size: 1.15rem;
+  margin-top: 0;
+  margin-bottom: 0.35rem;
+}
+
+/* Efecto de elevación y borde destacado al pasar el mouse por la tarjeta */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  border-color: #2c3e50;
+}
+
+
+/* ==========================================================================
+   5. FOOTER (ALTERNANCIA DE LOGOS SEGÚN MODO CLARO / OSCURO)
+   ========================================================================== */
+
+/* En modo claro oculta el logo diseñado para fondo oscuro */
+body.quarto-light .logo-dark {
+  display: none !important;
+}
+
+/* En modo oscuro oculta el logo diseñado para fondo claro */
+body.quarto-dark .logo-light {
+  display: none !important;
+}
+
+
+/* ==========================================================================
+   6. ADAPTACIONES PARA MODO OSCURO
+   ========================================================================== */
+
+/* Mantiene el color institucional #2c3e50 en la barra de botones */
+body.quarto-dark .navbar,
+body.quarto-dark #quarto-header {
+  background-color: #2c3e50 !important;
+}
+
+/* Fondo, borde y colores de texto legibles para las tarjetas en modo oscuro */
+body.quarto-dark .card {
+  background-color: #2b3035;
+  border-color: #495057;
+  color: #f8f9fa;
+}
+
+body.quarto-dark .card h3 {
+  color: #ffffff;
+}
+
+body.quarto-dark .card:hover {
+  border-color: #6ea8fe;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+}

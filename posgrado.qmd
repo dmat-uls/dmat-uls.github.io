@@ -1,0 +1,6 @@
+---
+title: "Posgrado"
+page-layout: full
+---
+
+Próximamente...
